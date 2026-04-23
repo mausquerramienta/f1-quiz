@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto Día 3 - F1 Trivia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img class="image" src="./Pictures/logoF1.png" alt="F1 Logo" width= 200px>
+        <h1>Trivia de la F1</h1>
+        <div class="intro">
+            <p>Estos son los récords más extraños e inusuales en la historia de la Fórmula 1.</p>
+            <p>¿Cuántos de ellos conoces?</p>
+            <p>Tienes 2 minutos para responder correctamente las 10 preguntas.</p>
+            <p>¿Estás listo?</p>
+            <br>
+            <button class="button" onclick="startTimer()">Comenzar</button>
+        </div>
+    </header>
+    <h2 id="timeLeft">02:00</h2>
+    <br>
+    <br>
+
+    <div class="quiz-container">
+        <div class="question-block">
+            <p>Pregunta 1<br>Tres pilotos marcaron el mismo tiempo de pole position en el Gran Premio de Europa de 1997. Jacques Villeneuve y Michael Schumacher fueron dos de los pilotos involucrados. ¿Quién fue el tercero?</p>
+            <img class="image" src="./Pictures/GP Europa 1997.jpg" alt="Gran Premio de Europa 1997">
+            <p>
+                Respuesta:
+                <input type="text" id="questionOne">
+                <button class="button">Confirmar</button>
+                R. Heinz-Harald Frentzen
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 2<br>¿Quién ostenta el récord de más pole positions sin haber ganado nunca un Gran Premio?</p>
+            <img class="image" src="./Pictures/Chris Amon.jpeg" alt="Chris Amon">
+            <p>
+                Respuesta:
+                <input type="text" id="questionTwo">
+                <button class="button">Confirmar</button>
+                R. Chris Amon
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 3<br>¿Y quién tiene el récord de más pole positions sin haber liderado nunca una vuelta de carrera?</p>
+            <img class="image" src="./Pictures/Teo Fabi.jpg" alt="Teo Fabi">
+            <p>
+                Respuesta:
+                <input type="text" id="questionThree">
+                <button class="button">Confirmar</button>
+                R. Teo Fabi
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 4<br>El mayor margen de victoria en un Gran Premio fue de 5m 12.750s, un récord establecido en el Gran Premio de Portugal de 1958. ¿Quién ganó esa carrera?</p>
+            <img class="image" src="./Pictures/GP Portugal 1958.jpg.avif" alt="GP Portugal 1958">
+            <p>
+                Respuesta:
+                <input type="text" id="questionFour">
+                <button class="button">Confirmar</button>
+                R. Stirling Moss
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 5<br>El margen más pequeño en una victoria de carrera es de solo 0.010s. ¿Quién estableció ese récord y por delante de qué otro piloto?</p>
+            <img class="image" src="./Pictures/Peter Gethin.jpeg" alt="Peter Gethin">
+            <p>
+                Respuesta:
+                <input type="text" id="questionFive">
+                <button class="button">Confirmar</button>
+                R. Peter Gethin por delante de Ronnie Peterson
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 6<br>¿Qué trío de pilotos ha terminado en el podio juntos con más frecuencia que cualquier otra combinación?</p>
+            <img class="image" src="./Pictures/Ham x Ver x Bot.jpg" alt="Hamilton x Bottas">
+            <p>
+                Respuesta:
+                <input type="text" id="questionSix">
+                <button class="button">Confirmar</button>
+                R. Bottas, Hamilton y Verstappen
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 7<br>¿Quién es el único piloto en la historia de la F1 que ha terminado en la posición 24 en un Gran Premio?</p>
+            <img class="image" src="./Pictures/Narain Karthikeyan.jpg.avif" alt="Narain Karthikeyan">
+            <p>
+                Respuesta:
+                <input type="text" id="questionSeven">
+                <button class="button">Confirmar</button>
+                R. Narain Karthikeyan
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 8<br>¿Qué piloto tiene el récord de haber participado en la mayor cantidad de Grandes Premios sin haber sumado nunca un punto?</p>
+            <img class="image" src="./Pictures/Luca Badoer.jpg" alt="Luca Badoer">
+            <p>
+                Respuesta:
+                <input type="text" id="questionEight">
+                <button class="button">Confirmar</button>
+                R. Luca Badoer
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 9<br>¿Qué piloto tiene la mayor cantidad de carreras iniciadas sin una victoria en la historia de la F1?</p>
+            <img class="image" src="./Pictures/Jenson Button.jpg" alt="Jenson Button">
+            <p>
+                Respuesta:
+                <input type="text" id="questionNine">
+                <button class="button">Confirmar</button>
+                R. Jenson Button
+            </p>
+        </div>
+        <br>
+
+        <div class="question-block">
+            <p>Pregunta 10<br>El mayor número de banderas rojas vistas en una sesión de clasificación es seis. ¿En qué circuito se estableció este récord?</p>
+            <img class="image" src="./Pictures/Red flag.jpeg" alt="Red flag">
+            <p>
+                Respuesta:
+                <input type="text" id="questionTen">
+                <button class="button">Confirmar</button>
+                R. Bakú
+            </p>
+        </div>
+    </div>
+
+    <div>
+        <br>
+        <button class="button" onclick="checkResults()" style="font-size: 20px; padding: 15px 40px">Finalizar y revisar puntaje.</button>
+        <br>
+    </div>
+    <br>
+    <footer>
+        <p>Blog: F1 Quiz</p>
+        <p>Author: mausquerramienta</p>
+    </footer>
+
+    <script>
+        let timerInterval; 
+
+        function startTimer() {
+            let secondsRemaining = 120;
+            const clockElement = document.getElementById("timeLeft");
+
+            clearInterval(timerInterval);
+            
+            timerInterval = setInterval(function() {
+                secondsRemaining--;
+                let minutes = Math.floor(secondsRemaining / 60);
+                let seconds = secondsRemaining % 60;
+                
+                clockElement.textContent = 
+                    String(minutes).padStart(2, "0") + ":" + 
+                    String(seconds).padStart(2, "0");
+                
+                if (secondsRemaining <= 0) {
+                    clearInterval(clockInterval);
+                    alert("¡Fin del juego!");
+                    checkResults();
+                }
+            }, 1000);
+        }
+
+        function checkResults() {
+            clearInterval(timerInterval);
+            let answers = {questionOne: "heinz-harald frentzen", 
+                       questionTwo: "chris amon", 
+                       questionThree: "teo fabi", 
+                       questionFour: "stirling moss", 
+                       questionFive: "peter gethin por delante de ronnie peterson", 
+                       questionSix: "bottas, hamilton y verstappen", 
+                       questionSeven: "narain karthikeyan", 
+                       questionEight: "luca badoer", 
+                       questionNine: "jenson button", 
+                       questionTen: "bakú"}
+            
+            let score = 0;
+
+            for (let id in answers) {
+                let userInput = document.getElementById(id).value.toLowerCase().trim()
+                if (userInput === answers[id]) {
+                    score ++ 
+                    document.getElementById(id).style.backgroundColor = "#d4edda";
+                } else {
+                    document.getElementById(id).style.backgroundColor = "#f8d7da";
+                }
+            }
+            alert(`Fin de la Trivia. Tu puntuación es de ${score} de 10.`)
+        }
+    </script>
+</body>
+</html>
