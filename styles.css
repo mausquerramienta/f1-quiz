@@ -1,0 +1,80 @@
+body {
+    font-family: 'Titillium Web', sans-serif;
+    background-color: #15151e;
+    color: #ffffff;
+    text-align: center;
+}
+
+header .image {
+    width: 500px;
+}
+
+h1 {
+    color: #e10600;
+    text-align: center;
+}
+
+h2 {
+    text-align: center;
+    position: sticky;
+    top: 0;
+    background-color: #15151e;
+    padding: 10px 0;
+    z-index: 100;
+}
+
+div {
+    color: #ffffff;
+    text-align: center;
+    font-style: 'Titillium Web', sans-serif;
+}
+
+input[type="text"] {
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 16px;
+    padding: 6px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+p {
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    font-style: 'Titillium Web', sans-serif;
+    background-color: #e10600;
+    color: #ffffff;
+    padding: 5px;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+.button {
+    background-color: #e10600;
+    color: #ffffff;
+    font-family: 'Titillium Web', sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 50px;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffffff;
+}
+
+.image {
+    display: block;
+    margin: 0 auto;
+    width: 1000px;
+    object-fit: contain;
+    border-radius: 8px;
+}
